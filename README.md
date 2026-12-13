@@ -14,6 +14,16 @@ A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application built
 
 ---
 
+## Screenshots
+
+### Incident Triage Dashboard
+![Incident Triage Dashboard](screenshots/dashboard.png)
+
+### AI Development with CodeZero (Code0)
+![CodeZero AI Assistant](screenshots/code0.png)
+
+ ---
+
 ## Tech Stack
 
 - **Frontend:** React.js (Vite), Axios, Lucide React Icons, Custom Responsive CSS
